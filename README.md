@@ -143,7 +143,13 @@ sf.write("samples/happy_energetic.wav", wav, 16000)
 
 ## 📈 Results
 
-> Fill these in with your real numbers after training.
+| ## Week 1 results|
+|- Songs used: 1802|
+|- Spectrogram chunks: 18020 (64 x 160, about 5.12 s each, max 10 per song)|
+|- Loudness vs arousal correlation: 0.18|
+|- Loudness vs valence correlation: 0.18|
+|- Brightness vs arousal correlation: 0.46|
+|- Brightness vs valence correlation: 0.49|
 
 **Emotion predictor (validation set, split by song)**
 
